@@ -12,7 +12,8 @@ You need to create and App and obtain the Client ID
 * http://localhost:58985/xero
 * http://localhost:58986/xero
 * http://localhost:58987/xero
-delphiXERO will start a webserver on 1 of 3 ports (This allows for ports in use or a multiuser environment) XERO only allows 3 redirect URI's
+
+_delphiXERO will start a webserver on 1 of 3 ports (This allows for ports in use or a multiuser environment) XERO only allows 3 redirect URI's_
 
 3. Obtain your Client ID
 ![](http://littleearthsolutions.net/wp-content/uploads/2020/10/xero-client-id.png)

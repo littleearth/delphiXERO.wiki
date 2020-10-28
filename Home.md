@@ -4,13 +4,16 @@ The new library follows the PKCE flow [XERO PKCE Flow](https://developer.xero.co
 
 # Basic Steps
 
-## Register your application at [XERO Developer](https://developer.xero.com/)
+## Register your application
 
-You need to create and App and obtain the Client ID
+You need to create and App and obtain the Client ID, visit [XERO Developer](https://developer.xero.com/)
 
 ![](http://littleearthsolutions.net/wp-content/uploads/2020/10/xero-app.png)
 
-## The 3 OAuth 2.0 redirect URIs are recommended however you can adjust to ports and endpoint but this is the default.
+### OAuth 2.0 redirect URIs
+
+The 3 OAuth 2.0 redirect URIs are recommended however you can adjust to ports and endpoint but this is the default.
+
 * http://localhost:58985/xero
 * http://localhost:58986/xero
 * http://localhost:58987/xero
